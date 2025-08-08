@@ -1,0 +1,175 @@
+body {
+    background: #000;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    perspective: 1000px;
+}
+
+.solar-system {
+    position: relative;
+    width: 800px;
+    height: 800px;
+    transform-style: preserve-3d;
+}
+
+.sun {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle, #ffd700, #ff8c00);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 50px #ffd700, 0 0 100px #ff8c00;
+}
+
+.orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: rotate linear infinite;
+}
+
+.planet {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Orbit va sayyoralar uchun o'lchamlar va ranglar */
+.mercury-orbit {
+    width: 100px;
+    height: 100px;
+    animation-duration: 4s;
+}
+
+.mercury {
+    background: #b0b0b0;
+    top: 0;
+    left: 50%;
+}
+
+.venus-orbit {
+    width: 150px;
+    height: 150px;
+    animation-duration: 10s;
+}
+
+.venus {
+    background: #e6b800;
+    top: 0;
+    left: 50%;
+    width: 12px;
+    height: 12px;
+}
+
+.earth-orbit {
+    width: 200px;
+    height: 200px;
+    animation-duration: 15s;
+}
+
+.earth {
+    background: #00f;
+    top: 0;
+    left: 50%;
+    width: 14px;
+    height: 14px;
+}
+
+.mars-orbit {
+    width: 250px;
+    height: 250px;
+    animation-duration: 20s;
+}
+
+.mars {
+    background: #ff4500;
+    top: 0;
+    left: 50%;
+    width: 12px;
+    height: 12px;
+}
+
+.jupiter-orbit {
+    width: 350px;
+    height: 350px;
+    animation-duration: 40s;
+}
+
+.jupiter {
+    background: #deb887;
+    top: 0;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+}
+
+.saturn-orbit {
+    width: 450px;
+    height: 450px;
+    animation-duration: 60s;
+}
+
+.saturn {
+    background: #f4a460;
+    top: 0;
+    left: 50%;
+    width: 18px;
+    height: 18px;
+}
+
+.uranus-orbit {
+    width: 550px;
+    height: 550px;
+    animation-duration: 80s;
+}
+
+.uranus {
+    background: #00ced1;
+    top: 0;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+}
+
+.neptune-orbit {
+    width: 650px;
+    height: 650px;
+    animation-duration: 100s;
+}
+
+.neptune {
+    background: url(./neptune.png);
+    top: 0;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+}
+.sun img{
+    body{
+    background-image: url(./pngwing.com\ \(1\).png);
+    height: 100px;
+    width: 100vh;
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
